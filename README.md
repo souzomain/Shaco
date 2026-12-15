@@ -60,6 +60,11 @@ https://havocframework.com/docs/agent
 
 the upload option not work if the size of file is > 7000 because http hardcoded not work with chunk. I'm working on this.
 
+# Contributors
+
+* [souzomain](https://github.com/souzomain)
+* [met0n](https://github.com/met0n)
+
 # TODO
 
 TODO of the project
